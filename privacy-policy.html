@@ -137,34 +137,34 @@
       </section>
 
       <section class="card">
-        <h2>Online Leaderboards (Supabase)</h2>
-        <p>To power the global and country rankings (All-Time, Weekly, and Daily Cup), the game sends only minimal leaderboard information to our Supabase backend over encrypted HTTPS:</p>
+        <h2>Optional Google Sign-In &amp; Cloud Sync (Supabase Auth)</h2>
+        <p>You can play Classic mode as a guest with no login. If you choose <strong>Continue with Google</strong> (required to post scores to Ranks, enter the Daily Cup, and sync progress across devices), we store only:</p>
         <ul>
-          <li><strong>Anonymous device ID:</strong> a randomly generated identifier stored locally so your own scores can update without creating an account or sharing an email.</li>
+          <li><strong>Account ID &amp; email:</strong> your Google account identifier and email address managed by Supabase Auth solely to verify your identity, prevent duplicate leaderboard spam, and enforce fair Daily Cup attempts.</li>
           <li><strong>Display name:</strong> the nickname you choose (editable anytime in your Profile).</li>
           <li><strong>Country code:</strong> a 2-letter code (for example, <code>EG</code> or <code>US</code>) auto-detected from your SIM/network or device region settings without GPS or location permissions.</li>
-          <li><strong>Game scores &amp; supporter status:</strong> your best Classic, Weekly, and Daily Cup scores and whether Avoid Plus is active.</li>
+          <li><strong>Game progress &amp; supporter status:</strong> your stars, unlocked skins, best scores (Classic, Weekly, Daily Cup), gameplay stats, and whether Avoid Plus is active.</li>
         </ul>
       </section>
 
       <section class="card">
         <h2>In-App Purchases (Google Play Billing)</h2>
-        <p>The optional one-time purchase <strong>Avoid Plus</strong> is processed entirely by Google Play Billing. BasicPlay never receives, processes, or stores your payment card or billing details.</p>
+        <p>The optional one-time purchase <strong>Avoid Plus</strong> is processed entirely by Google Play Billing. BasicPlay never receives, processes, or stores your payment card or billing details. Ownership is linked to your Google Play account and restores automatically when you reinstall.</p>
       </section>
 
       <section class="card">
         <h2>Local Device Storage</h2>
-        <p>Your progress, earned stars, unlocked worlds and skins, sound/vibration toggles, and language preference are stored locally on your device using Unity storage.</p>
+        <p>Your local progress, audio/vibration toggles, and language preference are stored on your device using Unity storage.</p>
       </section>
 
       <section class="card">
         <h2>Children's Privacy</h2>
-        <p>Avoid requires no sign-up, collects no email addresses or real names, contains no chat or social messaging, and displays no ads. It is designed to be safe for all ages.</p>
+        <p>Avoid contains no chat, no social messaging, and no ads. It is designed to be safe for all ages.</p>
       </section>
 
       <section class="card">
-        <h2>Data Deletion &amp; Contact</h2>
-        <p>You can change your display name anytime inside the Profile screen. To request deletion of your leaderboard entries or ask a privacy question, please open an issue at <a href="https://github.com/iosamammohamed/avoid-legal/issues" target="_blank" rel="noopener">github.com/iosamammohamed/avoid-legal/issues</a>.</p>
+        <h2>Account &amp; Data Deletion</h2>
+        <p>If you signed in with Google, you can permanently delete your account, cloud profile, Daily Cup history, and leaderboard entries anytime directly inside the game via <strong>Profile → Delete account</strong>. You can also contact us or request help at <a href="https://github.com/iosamammohamed/avoid-legal/issues" target="_blank" rel="noopener">github.com/iosamammohamed/avoid-legal/issues</a>.</p>
       </section>
     </main>
 
@@ -177,34 +177,34 @@
       </section>
 
       <section class="card">
-        <h2>لوحة المتصدرين أونلاين (Supabase)</h2>
-        <p>عشان نعرض ترتيبك العالمي وترتيب بلدك (الكل، الأسبوعي، والكأس اليومي)، اللعبة بتبعت أقل قدر ممكن من البيانات لسيرفر Supabase بشكل مشفر (HTTPS):</p>
+        <h2>تسجيل الدخول بجوجل والمزامنة (اختياري)</h2>
+        <p>تقدر تلعب الكلاسيك كضيف من غير تسجيل. ولو اخترت <strong>المتابعة بحساب جوجل</strong> (مطلوب لتسجيل ترتيبك في المتصدرين، دخول الكأس اليومي، وحفظ تقدمك بين الأجهزة)، بنخزن فقط:</p>
         <ul>
-          <li><strong>معرّف جهاز عشوائي:</strong> رقم مجهول بيتخزن على جهازك عشان نحدّث سكوراتك من غير تسجيل حساب أو إيميل.</li>
+          <li><strong>معرّف الحساب والإيميل:</strong> عبر Supabase Auth للتأكد من هويتك، منع السبام على لوحة المتصدرين، وضمان عدالة محاولات الكأس اليومي.</li>
           <li><strong>الاسم الظاهر:</strong> الاسم اللي إنت بتختاره وتقدر تعدّله في أي وقت من صفحة البروفايل.</li>
           <li><strong>كود الدولة:</strong> حرفين بس (زي <code>EG</code>) بيتعرفوا تلقائياً من الشريحة أو إعدادات المنطقة من غير أي صلاحيات موقع أو GPS.</li>
-          <li><strong>السكورات وحالة Plus:</strong> أعلى أرقامك في الكلاسيك والأسبوعي والكأس اليومي، وما إذا كنت مفعّل Avoid Plus.</li>
+          <li><strong>التقدم وحالة Plus:</strong> نجومك، الأشكال المفتوحة، أعلى أرقامك، إحصائيات اللعب، وما إذا كنت مفعّل Avoid Plus.</li>
         </ul>
       </section>
 
       <section class="card">
         <h2>المشتريات داخل اللعبة (Google Play Billing)</h2>
-        <p>شراء <strong>Avoid Plus</strong> (دفعة واحدة اختيارية) بيتم بالكامل عن طريق Google Play. BasicPlay مابتشوفش ومابتخزنش أي بيانات دفع أو بطاقات بنكية.</p>
+        <p>شراء <strong>Avoid Plus</strong> (دفعة واحدة اختيارية) بيتم بالكامل عن طريق Google Play. BasicPlay مابتشوفش ومابتخزنش أي بيانات دفع أو بطاقات بنكية، والشراء مرتبط بحساب Google Play وبيرجع تلقائياً لو مسحت اللعبة ونزلتها.</p>
       </section>
 
       <section class="card">
         <h2>التخزين المحلي على الجهاز</h2>
-        <p>تقدمك، نجومك، العوالم والأشكال المفتوحة، إعدادات الصوت والاهتزاز، واللغة بيتخزنوا محلياً على جهازك فقط.</p>
+        <p>تقدمك المحلي، إعدادات الصوت والاهتزاز، واللغة بيتخزنوا محلياً على جهازك فقط.</p>
       </section>
 
       <section class="card">
         <h2>خصوصية الأطفال</h2>
-        <p>اللعبة مش محتاجة حساب، ومابتجمعش إيميلات أو أسماء حقيقية، ومفيهاش شات ولا إعلانات، وهي آمنة لجميع الأعمار.</p>
+        <p>اللعبة مفيهاش شات ولا رسائل ولا إعلانات، وهي آمنة لجميع الأعمار.</p>
       </section>
 
       <section class="card">
-        <h2>حذف البيانات والتواصل</h2>
-        <p>تقدر تغيّر اسمك الظاهر في أي وقت من صفحة البروفايل. ولو حابب تطلب حذف بياناتك من لوحة المتصدرين أو عندك أي استفسار، تقدر تفتح Issue هنا: <a href="https://github.com/iosamammohamed/avoid-legal/issues" target="_blank" rel="noopener">github.com/iosamammohamed/avoid-legal/issues</a>.</p>
+        <h2>حذف الحساب والبيانات</h2>
+        <p>لو سجّلت دخول بجوجل، تقدر تمسح حسابك وبياناتك السحابية وأرقامك في المتصدرين نهائياً من جوه اللعبة فوراً عبر <strong>البروفايل ← حذف الحساب</strong>. وتقدر كمان تتواصل معانا هنا: <a href="https://github.com/iosamammohamed/avoid-legal/issues" target="_blank" rel="noopener">github.com/iosamammohamed/avoid-legal/issues</a>.</p>
       </section>
     </main>
 
