@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avoid — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #081224;
+      --card: rgba(20, 35, 62, 0.78);
+      --border: rgba(142, 186, 232, 0.16);
+      --text: #edf2ff;
+      --muted: #9eb0cc;
+      --cream: #f2e6ca;
+      --gold: #f4c96b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Cairo", sans-serif;
+      background: radial-gradient(circle at 50% 0%, #162d4d 0%, var(--bg) 62%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      padding: 28px 18px 56px;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand img {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+    .brand h1 {
+      font-size: 1.55rem;
+      letter-spacing: 0.04em;
+      color: var(--cream);
+      line-height: 1.2;
+    }
+    .brand p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .lang-btn {
+      background: rgba(242, 230, 202, 0.12);
+      color: var(--cream);
+      border: 1px solid rgba(242, 230, 202, 0.28);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    .lang-btn:hover { background: rgba(242, 230, 202, 0.2); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px 22px;
+      margin-bottom: 16px;
+      backdrop-filter: blur(8px);
+    }
+    .badge {
+      display: inline-block;
+      color: var(--gold);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+    h2 {
+      font-size: 1.12rem;
+      color: var(--cream);
+      margin-bottom: 8px;
+    }
+    p, li {
+      color: #d6e0f5;
+      font-size: 0.97rem;
+    }
+    ul {
+      padding-inline-start: 20px;
+      margin-top: 6px;
+    }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--gold);
+      text-decoration: none;
+      border-bottom: 1px dashed rgba(244, 201, 107, 0.45);
+    }
+    a:hover { border-bottom-style: solid; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <img src="app_icon_512.png" alt="Avoid App Icon" />
+        <div>
+          <h1 id="hdr-title">Avoid — Privacy Policy</h1>
+          <p id="hdr-sub">BasicPlay · Package: com.basicplay.avoid · Effective December 2026</p>
+        </div>
+      </div>
+      <button id="lang-toggle" class="lang-btn" type="button">العربية</button>
+    </header>
+
+    <!-- ENGLISH -->
+    <main id="content-en">
+      <section class="card">
+        <span class="badge">100% Ad-Free</span>
+        <h2>Our Promise</h2>
+        <p>Avoid is a calm, ad-free game built by BasicPlay. We do <strong>not</strong> show third-party ads, include advertising SDKs, track you across apps, or sell your data.</p>
+      </section>
+
+      <section class="card">
+        <h2>Online Leaderboards (Supabase)</h2>
+        <p>To power the global and country rankings (All-Time, Weekly, and Daily Cup), the game sends only minimal leaderboard information to our Supabase backend over encrypted HTTPS:</p>
+        <ul>
+          <li><strong>Anonymous device ID:</strong> a randomly generated identifier stored locally so your own scores can update without creating an account or sharing an email.</li>
+          <li><strong>Display name:</strong> the nickname you choose (editable anytime in your Profile).</li>
+          <li><strong>Country code:</strong> a 2-letter code (for example, <code>EG</code> or <code>US</code>) auto-detected from your SIM/network or device region settings without GPS or location permissions.</li>
+          <li><strong>Game scores &amp; supporter status:</strong> your best Classic, Weekly, and Daily Cup scores and whether Avoid Plus is active.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>In-App Purchases (Google Play Billing)</h2>
+        <p>The optional one-time purchase <strong>Avoid Plus</strong> is processed entirely by Google Play Billing. BasicPlay never receives, processes, or stores your payment card or billing details.</p>
+      </section>
+
+      <section class="card">
+        <h2>Local Device Storage</h2>
+        <p>Your progress, earned stars, unlocked worlds and skins, sound/vibration toggles, and language preference are stored locally on your device using Unity storage.</p>
+      </section>
+
+      <section class="card">
+        <h2>Children's Privacy</h2>
+        <p>Avoid requires no sign-up, collects no email addresses or real names, contains no chat or social messaging, and displays no ads. It is designed to be safe for all ages.</p>
+      </section>
+
+      <section class="card">
+        <h2>Data Deletion &amp; Contact</h2>
+        <p>You can change your display name anytime inside the Profile screen. To request deletion of your leaderboard entries or ask a privacy question, please open an issue at <a href="https://github.com/iosamammohamed/avoid-legal/issues" target="_blank" rel="noopener">github.com/iosamammohamed/avoid-legal/issues</a>.</p>
+      </section>
+    </main>
+
+    <!-- ARABIC -->
+    <main id="content-ar" class="hidden">
+      <section class="card">
+        <span class="badge">بدون إعلانات ١٠٠٪</span>
+        <h2>وعدنا ليك</h2>
+        <p>لعبة Avoid هي لعبة هادية وبدون أي إعلانات من تطوير BasicPlay. إحنا <strong>مابنحطش</strong> إعلانات خارجية، ومابنستخدمش أي أدوات تتبع إعلانية، ومابنبيعش بياناتك أبداً.</p>
+      </section>
+
+      <section class="card">
+        <h2>لوحة المتصدرين أونلاين (Supabase)</h2>
+        <p>عشان نعرض ترتيبك العالمي وترتيب بلدك (الكل، الأسبوعي، والكأس اليومي)، اللعبة بتبعت أقل قدر ممكن من البيانات لسيرفر Supabase بشكل مشفر (HTTPS):</p>
+        <ul>
+          <li><strong>معرّف جهاز عشوائي:</strong> رقم مجهول بيتخزن على جهازك عشان نحدّث سكوراتك من غير تسجيل حساب أو إيميل.</li>
+          <li><strong>الاسم الظاهر:</strong> الاسم اللي إنت بتختاره وتقدر تعدّله في أي وقت من صفحة البروفايل.</li>
+          <li><strong>كود الدولة:</strong> حرفين بس (زي <code>EG</code>) بيتعرفوا تلقائياً من الشريحة أو إعدادات المنطقة من غير أي صلاحيات موقع أو GPS.</li>
+          <li><strong>السكورات وحالة Plus:</strong> أعلى أرقامك في الكلاسيك والأسبوعي والكأس اليومي، وما إذا كنت مفعّل Avoid Plus.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>المشتريات داخل اللعبة (Google Play Billing)</h2>
+        <p>شراء <strong>Avoid Plus</strong> (دفعة واحدة اختيارية) بيتم بالكامل عن طريق Google Play. BasicPlay مابتشوفش ومابتخزنش أي بيانات دفع أو بطاقات بنكية.</p>
+      </section>
+
+      <section class="card">
+        <h2>التخزين المحلي على الجهاز</h2>
+        <p>تقدمك، نجومك، العوالم والأشكال المفتوحة، إعدادات الصوت والاهتزاز، واللغة بيتخزنوا محلياً على جهازك فقط.</p>
+      </section>
+
+      <section class="card">
+        <h2>خصوصية الأطفال</h2>
+        <p>اللعبة مش محتاجة حساب، ومابتجمعش إيميلات أو أسماء حقيقية، ومفيهاش شات ولا إعلانات، وهي آمنة لجميع الأعمار.</p>
+      </section>
+
+      <section class="card">
+        <h2>حذف البيانات والتواصل</h2>
+        <p>تقدر تغيّر اسمك الظاهر في أي وقت من صفحة البروفايل. ولو حابب تطلب حذف بياناتك من لوحة المتصدرين أو عندك أي استفسار، تقدر تفتح Issue هنا: <a href="https://github.com/iosamammohamed/avoid-legal/issues" target="_blank" rel="noopener">github.com/iosamammohamed/avoid-legal/issues</a>.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p id="ftr-text">© 2026 BasicPlay · Avoid</p>
+    </footer>
+  </div>
+
+  <script>
+    const btn = document.getElementById("lang-toggle");
+    const en = document.getElementById("content-en");
+    const ar = document.getElementById("content-ar");
+    const title = document.getElementById("hdr-title");
+    const sub = document.getElementById("hdr-sub");
+    const ftr = document.getElementById("ftr-text");
+    let isAr = false;
+
+    btn.addEventListener("click", () => {
+      isAr = !isAr;
+      document.documentElement.lang = isAr ? "ar" : "en";
+      document.documentElement.dir = isAr ? "rtl" : "ltr";
+      en.classList.toggle("hidden", isAr);
+      ar.classList.toggle("hidden", !isAr);
+      btn.textContent = isAr ? "English" : "العربية";
+      title.textContent = isAr ? "Avoid — سياسة الخصوصية" : "Avoid — Privacy Policy";
+      sub.textContent = isAr
+        ? "BasicPlay · الحزمة: com.basicplay.avoid · سارية من ديسمبر ٢٠٢٦"
+        : "BasicPlay · Package: com.basicplay.avoid · Effective December 2026";
+      ftr.textContent = isAr ? "© ٢٠٢٦ BasicPlay · Avoid" : "© 2026 BasicPlay · Avoid";
+    });
+  </script>
+</body>
+</html>
